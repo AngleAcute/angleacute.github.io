@@ -40,8 +40,6 @@
 }
 
 
-
-
 @layer default, components, special, extra, override;
 
 
@@ -59,6 +57,28 @@
 	}
 }
 @layer special{
+	#indexBody{
+		height: 100svh;
+		gap: 5svh;
+		> header{align-self: end;}
+		> main{align-self: baseline;
+			> ul{
+				display: grid;
+				gap: 3svh;
+				padding: 0;
+				margin: 0;
+				margin-bottom: 50px;
+				> li{
+					font-size: 100px;
+					list-style: none;
+					text-align: center;
+					> a{
+						text-decoration: none;
+					}
+				}
+			}
+		}
+	}
 }
 @layer components{
 	#menuButtons{
@@ -156,11 +176,22 @@
 	}
 	#navList{
 		display: grid;
+		padding: 0;
+		margin: 0;
 		grid-template-columns: repeat(2, 1fr);
 		> li{
 			list-style: none;
 			text-align: center;
+			> a{
+				text-decoration: none;
+				font-size: 50px;
+			}
 		}
+	}
+	.contentTitle{
+		margin-top: 6vh;
+		margin-bottom: 20px;
+		font-size: 90px
 	}
 }
 @layer default{
@@ -177,12 +208,14 @@
 			place-items: center;
 		}
 		> main{
+			display: grid;
 			width: 800px;
 		}
 	}
 	h1{
 		font-size: 44px;
 		font-weight: normal;
+		text-align: center;
 	}
 	h2{
 		font-size: 37px; 
@@ -193,7 +226,7 @@
 	}
 	a{
 		color: var(--unfocusedColor);
-		transition: color 0.2s, text-shadow 0.4s;
+		transition: color 0.2s, text-shadow 0.2s;
 		&:hover{
 			color: var(--primaryColor);
 			text-shadow: 0.3px 0.3px var(--primaryColor);
@@ -211,6 +244,41 @@
 	img{
 		filter: var(--themeFilter);
 		max-height: 100%;
+	}
+}
+
+@media (max-width: 840px){
+	@layer special{
+		#indexBody{
+			> header > img {width: 90vw}
+			> main{
+				> ul{
+					width: 95vw;
+					gap: 30px;
+					margin-bottom: 50px;
+					> li{
+						font-size: 60px;
+					}
+				}
+		}
+	}
+	}
+	@layer components{
+		.contentTitle{
+			font-size: 70px;
+			margin-top: 2vh;
+			margin-bottom: 10px;
+		}
+	}
+	@layer default{
+		body{ 
+			> header{width: 100vw;}
+			> main{width: 95vw;}
+		}
+		h1{font-size: 40px}
+		h2{font-size: 34px}
+		p{font-size: 19px}
+		li{font-size: 18px}
 	}
 }
 
