@@ -34,9 +34,23 @@
 	--themeList:square;
 }
 
+:root:has(#script:checked){
+	--primaryColor:#8E3F34;
+	--unfocusedColor:#325884;
+	--backgroundColor:#bbad97;
+	--themeFilter:brightness(0) invert(30%) sepia(16%) saturate(1659%) hue-rotate(172deg) brightness(99%) contrast(91%);
+	--themeFont:scriptFont;
+	--themeList:hebrew;
+}
+
+
 @font-face{
 	font-family: pixelFont;
 	src: url(assets/pixels.woff2);
+}
+@font-face{
+	font-family: scriptFont;
+	src: url(assets/BLKCHCRY.woff2);
 }
 
 
@@ -113,6 +127,36 @@
 			}
 		}
 	}
+	#projectBody{
+		> main > ul{
+			padding: 0;
+			margin: 0;
+			> li{
+				list-style: none;
+				> a{
+					display: flex;
+					text-decoration: none;
+					> img{
+						max-width: 140px;
+						object-fit: contain;
+						padding: 15px;
+						margin-right: 20px;
+						box-sizing: border-box;
+					}
+					> section{
+						> h2{
+							margin-bottom: 20px;
+						}
+						> hr{
+							width: 70%;
+							margin-left: 0;
+							color: inherit;
+						}
+					}
+				}
+			}
+		}
+	}
 }
 @layer components{
 	#menuButtons{
@@ -164,7 +208,11 @@
 					#thomas + label > section{
 						#primary{background-color: #40ce54}
 						#unfocused{background-color: #f09}
-						#background{background-color: #12f}}
+						#background{background-color: #123}}
+					#script + label > section{
+						#primary{background-color: #8E3F34}
+						#unfocused{background-color: #325884}
+						#background{background-color: #bbad97}}
 
 					> input{display: none;}
 					> label{
@@ -284,7 +332,7 @@
 		list-style: var(--themeList);
 	}
 	hr{
-		width: 40%; 
+		width: 80%; 
 		color: var(--primaryColor);
 	}
 	img{
@@ -322,6 +370,30 @@
 			> main > ul > li > a{
 				font-size: 40px;
 				> img{ max-height:50px; }
+			}
+		}
+		#projectBody{
+			> header > h1{
+				font-size: 65px;
+			}
+
+			> main > ul > li > a{
+				flex-direction: column;
+				align-items: center;
+				> img{
+					max-height: 120px;
+					max-width: auto;
+					margin: 0;
+				}
+				> section{
+					> h2{
+						margin-top: 0;
+						text-align: center;
+					}
+					> hr{
+						width: 100%;
+					}
+				}
 			}
 		}
 	}

@@ -6,7 +6,7 @@
 	<title>Angle</title>
 	<link rel="stylesheet" type="text/css" href="style.css">
 </head>
-<body>
+<body id="projectBody">
 	<section id="menuButtons">
 		<a href="index.html"><img src="assets/pixelArrow.png"></a>
 		<section>
@@ -48,29 +48,58 @@
 						</section>
 					</label>
 				</li>
+				<li>
+					<input type="radio" id="script" name="themeRadio">
+					<label for="script">
+						Script
+						<hr>
+						<section>
+							<figure id="background"></figure>
+							<figure id="unfocused"></figure>
+							<figure id="primary"></figure>
+						</section>
+					</label>
+				</li>
+
 			</menu>
 		</section>
 	</section>
+
 	<header>
 		<h1>My Projects</h1>
 	</header>
+
 	<main>
 		<hr>
 		<ul>
-			<li><a href="" class="projectLink">
+
+			<li><a href="">
 				<img src="assets/pay-per-age.png">
-				<section class="projectEntry">
-				<h2>Project Butterfly</h2>
-				<hr>
-				<p>Visual novel dating simulator that I'm working on at school, I'll make this a link to the website once it's finished.</p>
-			</section></a></li>
-			<li class="blockList"><a href="https://github.com/AngleAcute/angleacute.github.io" class="projectLink">
+				<section>
+					<h2>Project Butterfly</h2>
+					<hr>
+					<p>Visual novel dating simulator that I'm working on at school, I'll make this a link to the website once it's finished.</p>
+				</section>
+			</a></li>
+
+			<li><a href="https://github.com/AngleAcute/angleacute.github.io">
 				<img src="assets/acute.png">
-				<section class="projectEntry">
-				<h2>Project Turner Angle</h2>
-				<hr>
-				<p>I have countless aliases, Project Turner Angle is about connecting all of them. This website is part of that project!</p>
-			</section></a></li>
+				<section>
+					<h2>Project Turner Angle</h2>
+					<hr>
+					<p>I have countless aliases, Project Turner Angle is about connecting all of them. This website is part of that project!</p>
+				</section>
+			</a></li>
+
+			<li><a href="https://angleacute.github.io/SCHEMATIC/">
+				<img src="assets/schematicIcon.png">
+				<section>
+					<h2>SCHEMATIC</h2>
+					<hr>
+					<p>A small browser game made in a few hours (With a few bug fixes afterwards). Unfortunately it lacks compatibility with most systems, screens, and browsers. It was made for Firefox on a Macbook Air.</p>
+				</section>
+			</a></li>
+
 		</ul>
 	</main>
 	<script src="script.js"></script>
