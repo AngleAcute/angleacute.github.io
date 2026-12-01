@@ -473,3 +473,7 @@
 		li{font-size: 18px}
 	}
 }
+
+@view-transition {
+	navigation: auto;
+}
